@@ -2,7 +2,7 @@ module security_chat_app
 
 go 1.26.0
 
-require gopkg.in/go-ini/ini.v1 v1.67.0
+require gopkg.in/ini.v1 v1.67.0
 
 require (
 	cloud.google.com/go/firestore v1.29.2
