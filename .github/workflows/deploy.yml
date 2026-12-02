@@ -30,7 +30,7 @@ jobs:
           fi
 
       - name: main_deploy
-        uses: appleboy/ssh-action@bd83ba7e2b3b59ec4007ddc30c72ef12e5d2fff7
+        uses: appleboy/ssh-action@c4f70287fc37c43b14b30b407224bbbc8e8c6327
         with:
           host: ${{ secrets.VPS_HOST }}
           username: ${{ secrets.VPS_USER }}
@@ -42,7 +42,7 @@ jobs:
             git pull origin "$DEPLOY_BRANCH"
 
       - name: restart_server
-        uses: appleboy/ssh-action@bd83ba7e2b3b59ec4007ddc30c72ef12e5d2fff7
+        uses: appleboy/ssh-action@c4f70287fc37c43b14b30b407224bbbc8e8c6327
         with:
           host: ${{ secrets.VPS_HOST }}
           username: ${{ secrets.VPS_USER }}
