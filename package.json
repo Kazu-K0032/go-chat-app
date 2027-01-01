@@ -26,7 +26,7 @@
     "gulp": "^5.0.0",
     "gulp-sass": "^6.0.1",
     "postcss": "^8.5.3",
-    "sass": "^1.86.0",
+    "sass": "^2.3.0",
     "stylelint": "^18.1.0",
     "stylelint-config-recess-order": "^7.10.1",
     "stylelint-config-standard-scss": "^18.0.0",
